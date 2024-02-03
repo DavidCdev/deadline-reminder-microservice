@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+google-api-python-client
+google-auth
+httpx[http2]
+python-dotenv
+clio-auth==0.2.1 # or use OAuth manual if unavailable
+twilio
+# or replace with GoHighLevel HTTP API as needed
