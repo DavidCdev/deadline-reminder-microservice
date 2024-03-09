@@ -23,3 +23,4 @@ def run_sync(background_tasks: BackgroundTasks):
     """Trigger a Clio sync and send reminders (usually run by scheduler)."""
     background_tasks.add_task(process_deadlines)
     return {"status": "sync triggered"}
+
