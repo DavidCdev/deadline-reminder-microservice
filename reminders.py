@@ -41,3 +41,4 @@ def rule_applies(deadline, rule):
     if now >= reminder_time and now < due_datetime:
         return True
     return False
+
