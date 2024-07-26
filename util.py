@@ -17,3 +17,4 @@ def retry_on_failure(max_attempts=3, wait_time=2):
                     time.sleep(wait_time * (2 ** (attempts-1)))
         return wrapper
     return decorator
+
