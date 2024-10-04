@@ -24,3 +24,4 @@ def send_email(deadline, rule):
     r = requests.post(gohighlevel_api_url, json=payload)
     r.raise_for_status()
     logging.info(f"Sent email to {rule['recipient']} for {deadline['id']}")
+
