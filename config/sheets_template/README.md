@@ -23,3 +23,4 @@
 - `sent_at`: Timestamp (UTC, ISO8601)
 - `success`: TRUE/FALSE
 - `info`: Optional error/debug info
+
