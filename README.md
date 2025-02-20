@@ -46,3 +46,4 @@ This is a lightweight Python microservice built with FastAPI to automate legal d
 
 ---
 Questions? See `/docs/` or open an issue!
+
