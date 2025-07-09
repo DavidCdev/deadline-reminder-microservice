@@ -16,3 +16,4 @@ def fetch_deadlines():
     entries = r.json()["data"]
     logging.info(f"Fetched {len(entries)} deadlines from Clio")
     return [{"id": e["id"], "date": e["due_at"], "label": e["label"]} for e in entries]
+
