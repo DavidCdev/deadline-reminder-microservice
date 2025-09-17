@@ -56,3 +56,4 @@ def log_send(send_key, success, info=None):
         body={"values": [row]}
     ).execute()
     logging.info(f"Logged send {send_key} to sheet")
+
