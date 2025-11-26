@@ -24,3 +24,4 @@ def run_sync(background_tasks: BackgroundTasks):
     background_tasks.add_task(process_deadlines)
     return {"status": "sync triggered"}
 
+
