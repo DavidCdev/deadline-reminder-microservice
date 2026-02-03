@@ -42,3 +42,4 @@ def rule_applies(deadline, rule):
         return True
     return False
 
+
